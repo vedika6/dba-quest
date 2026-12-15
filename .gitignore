@@ -1,0 +1,23 @@
+# Visual Studio local settings and cache
+.vs/
+*.user
+*.suo
+
+# Build output
+bin/
+obj/
+
+# Azure Functions local configuration
+local.settings.json
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Node.js dependencies
+node_modules/
+
+# Python generated files
+__pycache__/
+.venv/
