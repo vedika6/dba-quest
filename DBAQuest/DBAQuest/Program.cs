@@ -13,6 +13,10 @@ var builder = FunctionsApplication.CreateBuilder(args);
 builder.ConfigureFunctionsWebApplication();
 builder.Services.AddSingleton<DatabaseService>();
 builder.Services.AddSingleton<QuestionRepository>();
+builder.Services.AddSingleton<UserRepository>();
+builder.Services.AddSingleton<AuthenticationRepository>();
+builder.Services.AddSingleton<SessionService>();
+builder.Services.AddHttpClient<GitHubAuthService>();
 
 builder.ConfigureFunctionsWebApplication();
 
